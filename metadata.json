@@ -1,0 +1,5 @@
+{
+  "name": "QR Restaurant Ordering System",
+  "description": "A comprehensive QR code-based ordering system for restaurants, featuring distinct interfaces for customers, staff, and administrators. Customers can view menus and place orders by scanning a QR code, staff can manage incoming orders, and admins can oversee menu items, tables, and staff accounts.",
+  "requestFramePermissions": []
+}
